@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little MissChef — Mumbai Cloud Patisserie, Cheese Platters &amp; Grazing Atelier</title>
+  <meta name="description" content="Little MissChef by Chef Aashna Tulsiani. Small-batch Belgian couverture desserts, artisanal birchwood cheese platters, gold-jarred dips, luxury gifting hampers, and bespoke grazing tables in Mumbai.">
+
+  <!-- 3-Tier Locked Typography System + Brand Calligraphic Script -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       TOP ARCHIVAL ATELIER RIBBON
+       ========================================================= -->
+  <div class="atelier-ribbon" role="region" aria-label="Kitchen dispatch bulletin">
+    <div class="atelier-ribbon__inner">
+      <span class="ribbon-item">ATELIER MUMBAI // BY CHEF AASHNA TULSIANI (SEP MUMBAI)</span>
+      <span class="ribbon-item ribbon-item--hide-sm">MADE-TO-ORDER CLOUD PATISSERIE &amp; GRAZING // 24–48 HR NOTICE</span>
+      <div class="ribbon-links">
+        <a href="https://www.instagram.com/__littlemisschef__" target="_blank" rel="noopener noreferrer" class="ribbon-link">@__littlemisschef__</a>
+        <span class="ribbon-sep" aria-hidden="true">/</span>
+        <button type="button" class="ribbon-link ribbon-link--btn" id="ribbon-whatsapp-btn">Direct WhatsApp Desk</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       PRIMARY NAVIGATION — Mulberry Crest & Custom Brass Motifs
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#hero-scene" class="brand-lockup" aria-label="Little MissChef Mumbai Home">
+        <span class="brand-crest" aria-hidden="true">
+          <span class="brand-crest__script">Little</span>
+          <span class="brand-crest__serif">MISSCHEF</span>
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-wordmark__top">
+            <span class="brand-script">Little</span>
+            <span class="brand-serif">MissChef</span>
+          </span>
+          <span class="brand-wordmark__sub">MUMBAI PATISSERIE &amp; GRAZING</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li>
+          <a href="#catalogue" class="nav-link">
+            <span class="nav-motif nav-motif--rosette" aria-hidden="true"></span>
+            Catalogue
+          </a>
+        </li>
+        <li>
+          <a href="#grazing-atelier" class="nav-link">
+            <span class="nav-motif nav-motif--cheese" aria-hidden="true"></span>
+            Grazing Tables
+          </a>
+        </li>
+        <li>
+          <a href="#kitchen-ledger" class="nav-link">
+            <span class="nav-motif nav-motif--jar" aria-hidden="true"></span>
+            Kitchen Dispatch
+          </a>
+        </li>
+        <li>
+          <a href="#atelier-story" class="nav-link">
+            <span class="nav-motif nav-motif--bell" aria-hidden="true"></span>
+            The Atelier
+          </a>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="tray-trigger" id="nav-tray-btn" aria-label="Open WhatsApp Tasting Tray">
+          <span class="tray-trigger__icon" aria-hidden="true"></span>
+          <span class="tray-trigger__label">Tasting Tray</span>
+          <span class="tray-trigger__count" id="nav-tray-count">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO DIORAMA SCENE — Asymmetric 12-Col Grid & Depth Interleaving
+         ========================================================= -->
+    <section class="diorama-scene archetype-split" id="hero-scene" aria-label="Little MissChef Atelier Showcase">
+
+      <!-- z-index 0: Base Salon Environment Plate -->
+      <div class="diorama-layer diorama-layer--bg" data-depth="0" style="--z: 0">
+        <img src="assets/hero-bg-plate.jpg" alt="" role="presentation" loading="eager">
+      </div>
+
+      <!-- z-index 5: Directional Mulberry Atmospheric Scrim (Stage-Left Contrast) -->
+      <div class="diorama-scrim diorama-scrim--stage-left" style="--z: 5" aria-hidden="true"></div>
+
+      <!-- z-index 15: Back Typography — Interleaved Masthead BEHIND Gateau Cutout -->
+      <div class="diorama-layer diorama-masthead-back" data-depth="0.14" style="--z: 15" aria-hidden="true">
+        <span class="masthead-watermark">MISSCHEF</span>
+      </div>
+
+      <!-- z-index 20: Hero Showpiece Cutout (Real Alpha PNG) overlapping masthead -->
+      <div class="diorama-layer diorama-layer--hero" data-depth="0.36" style="--z: 20">
+        <img src="assets/hero-centerpiece.png"
+             alt="Oblong vintage-piped Madagascar vanilla Chantilly cream gateau crowned with fresh crimson strawberries on an espresso marble slab with a brushed brass pastry fork"
+             loading="eager">
+      </div>
+
+      <!-- z-index 30: Foreground Artisanal Cheese Platter Cutout (Real Alpha PNG) -->
+      <div class="diorama-layer diorama-layer--fg" data-depth="0.68" style="--z: 30">
+        <img src="assets/fg-cheese-cutout.png" alt="" role="presentation" loading="eager">
+      </div>
+
+      <!-- z-index 40: Fine 35mm Patisserie Grain Blend Layer -->
+      <div class="diorama-layer diorama-texture diorama-texture--grain" data-depth="0" style="--z: 40">
+        <div class="grain-surface" role="presentation" aria-hidden="true"></div>
+      </div>
+
+      <!-- z-index 45: Vertical Archival Marginalia Spine -->
+      <aside class="diorama-spine-runner" style="--z: 45" aria-hidden="true">
+        <span>LITTLE MISSCHEF MUMBAI // DESSERTS, CHEESE PLATTERS, DIPS &amp; GRAZING</span>
+      </aside>
+
+      <!-- z-index 50: Stage-Left Editorial Column (Cols 1 to 6) -->
+      <div class="diorama-grid-content" style="--z: 50">
+        <div class="editorial-col">
+          <div class="archival-kicker">
+            <span class="stamp-badge">MUMBAI CLOUD KITCHEN</span>
+            <span class="kicker-code">CHEF AASHNA TULSIANI</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-title__script">The little things</span>
+            <span class="hero-title__serif">stay with you.</span>
+          </h1>
+
+          <p class="hero-lede">
+            Hand-piped 54.5% Belgian Callebaut couverture gateaux, artisanal birchwood cheese platters, small-batch dips sealed in gold-lidded blush jars, and multi-tiered grazing tables crafted to order in Mumbai.
+          </p>
+
+          <div class="hero-specs" role="list" aria-label="Atelier highlights">
+            <div class="hero-spec" role="listitem">
+              <span class="hero-spec__label">COUVERTURE &amp; DAIRY</span>
+              <span class="hero-spec__val">Belgian Callebaut &amp; Artisanal Cheeses</span>
+            </div>
+            <div class="hero-spec" role="listitem">
+              <span class="hero-spec__label">ORDER CONCIERGE</span>
+              <span class="hero-spec__val">Curate Tray &amp; Enquire on WhatsApp</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#catalogue" class="btn-primary">
+              <span class="btn-motif btn-motif--rosette" aria-hidden="true"></span>
+              Explore Kitchen Catalogue
+            </a>
+            <a href="#grazing-atelier" class="btn-secondary">
+              Book a Grazing Table
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CLOUD KITCHEN CATALOGUE — Interactive Menu Folio & Tray Builder
+         ========================================================= -->
+    <section class="section section--catalogue diorama-reveal" id="catalogue" aria-labelledby="catalogue-heading">
+      <div class="container">
+
+        <div class="catalogue-header">
+          <div class="catalogue-header__intro">
+            <span class="folio-label">FOLIO I // THE CLOUD KITCHEN MENU</span>
+            <h2 class="section-title" id="catalogue-heading">Curated Kitchen Catalogue</h2>
+            <p class="section-lede">
+              Select weights, guest portions, or dietary preferences to assemble your Tasting Tray, then dispatch your enquiry directly to our Mumbai kitchen WhatsApp desk for live batch confirmation.
+            </p>
+          </div>
+
+          <div class="catalogue-header__note">
+            <div class="plaque-callout">
+              <span class="plaque-callout__motif" aria-hidden="true"></span>
+              <div>
+                <p class="plaque-callout__title">100% Eggless &amp; Jain Customisations</p>
+                <p class="plaque-callout__copy">Most couverture cakes, cookies, dips, and cheeseboards can be prepared completely eggless or tailored to host preferences upon request.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filter & Search Controls Bar -->
+        <div class="catalogue-toolbar" role="region" aria-label="Filter kitchen catalogue">
+          <div class="category-tabs" role="tablist" aria-label="Menu categories">
+            <button type="button" class="cat-tab is-active" data-category="all" role="tab" aria-selected="true">
+              All Preparations <span class="cat-tab__num" data-count-for="all">10</span>
+            </button>
+            <button type="button" class="cat-tab" data-category="desserts" role="tab" aria-selected="false">
+              Couverture Desserts <span class="cat-tab__num" data-count-for="desserts">5</span>
+            </button>
+            <button type="button" class="cat-tab" data-category="cheese-grazing" role="tab" aria-selected="false">
+              Cheeseboards &amp; Grazing <span class="cat-tab__num" data-count-for="cheese-grazing">3</span>
+            </button>
+            <button type="button" class="cat-tab" data-category="dips-savoury" role="tab" aria-selected="false">
+              Dips &amp; Savoury <span class="cat-tab__num" data-count-for="dips-savoury">2</span>
+            </button>
+            <button type="button" class="cat-tab" data-category="gifting" role="tab" aria-selected="false">
+              Festive Gifting <span class="cat-tab__num" data-count-for="gifting">4</span>
+            </button>
+          </div>
+
+          <div class="toolbar-utilities">
+            <div class="search-field">
+              <label for="catalogue-search" class="sr-only">Search dishes or ingredients</label>
+              <input type="search" id="catalogue-search" placeholder="Search Callebaut, strawberry, cheese, dips..." autocomplete="off">
+            </div>
+
+            <div class="dietary-toggles">
+              <button type="button" class="pill-toggle" id="filter-eggless" aria-pressed="false">
+                <span class="veg-dot" aria-hidden="true"></span> Eggless Ready
+              </button>
+              <button type="button" class="pill-toggle" id="filter-express" aria-pressed="false">
+                24h Notice
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Menu Grid rendered & hydrated via app.js -->
+        <div class="catalogue-grid" id="catalogue-grid" aria-live="polite"></div>
+
+        <!-- Empty Search State -->
+        <div class="catalogue-empty" id="catalogue-empty" hidden>
+          <p class="catalogue-empty__title">No matching preparation in this filter view.</p>
+          <p class="catalogue-empty__sub">Looking for a custom flavour, mango seasonal special, or themed celebration cake? Send a direct note to Chef Aashna on WhatsApp.</p>
+          <div class="catalogue-empty__actions">
+            <button type="button" class="btn-secondary" id="reset-filters-btn">Show Full Menu</button>
+            <button type="button" class="btn-primary" id="custom-bake-whatsapp-btn">Ask About a Custom Bake</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BESPOKE GRAZING TABLES & LUXE GIFTING CONFIGURATOR
+         ========================================================= -->
+    <section class="section section--grazing diorama-reveal" id="grazing-atelier" aria-labelledby="grazing-heading">
+      <div class="container">
+        <div class="grazing-layout">
+
+          <!-- Stage-Left Visual & Craft Column -->
+          <div class="grazing-editorial">
+            <span class="folio-label folio-label--light">FOLIO II // SOIRÉES, HOSTING &amp; TROUSSEAU HAMPERS</span>
+            <h2 class="section-title section-title--light" id="grazing-heading">
+              If hosting had a love language, it would be a grazing table.
+            </h2>
+            <p class="section-lede section-lede--light">
+              Planning food for a Mumbai house party, milestone soirée, bridal brunch, or Diwali card night shouldn't feel stressful. Our team arrives on-site with antique brass risers, birchwood boards, artisanal cheeses, warm focaccia, house dips, and couverture petits fours.
+            </p>
+
+            <div class="grazing-mosaic">
+              <figure class="grazing-mosaic__main">
+                <img src="assets/menu/artisanal-cheese-platter.jpg"
+                     alt="Artisanal round birchwood cheese and charcuterie board with herb cheese logs, aged cheddar, brie, grapes, crackers, and honey"
+                     loading="lazy">
+                <figcaption>Signature Birchwood Cheese &amp; Accompaniment Styling</figcaption>
+              </figure>
+              <figure class="grazing-mosaic__inset">
+                <img src="assets/menu/festive-grazing-spread.jpg"
+                     alt="Candlelit Little MissChef multi-tier grazing table with Belgian chocolate cake, sliders, and grapes"
+                     loading="lazy">
+                <figcaption>On-Site Mumbai Soirée Setup</figcaption>
+              </figure>
+            </div>
+
+            <ul class="motif-feature-list">
+              <li class="motif-item motif-item--cheese">
+                <strong>Artisanal Cheese &amp; Savoury Architecture:</strong> Herb-rolled chèvre logs, aged cheddar &amp; brie wedges, pistachio-cranberry cheese truffles, mini brioche sliders, and slow-fermented scallion focaccia.
+              </li>
+              <li class="motif-item motif-item--jar">
+                <strong>Gold-Jarred House Dips &amp; Crisps:</strong> Truffle herb labneh, roasted red pepper muhammara, confit garlic hummus, and saffron aioli paired with seeded lavash.
+              </li>
+              <li class="motif-item motif-item--rosette">
+                <strong>Festive &amp; Corporate Gifting Hampers:</strong> Oxblood rigid gift boxes curated with Belgian chocolate fondue jars, savoury dips, walnut fudge brownies, and custom satin ribbon stationery.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Stage-Right Interactive WhatsApp Event Configurator Slab -->
+          <div class="grazing-planner-wrap">
+            <form class="grazing-planner" id="grazing-form" novalidate>
+              <div class="planner-header">
+                <span class="stamp-badge stamp-badge--light">BESPOKE BRIEF</span>
+                <h3 class="planner-title">Configure a Grazing or Gifting Enquiry</h3>
+                <p class="planner-sub">Compose your event brief below to open a structured WhatsApp consultation with Little MissChef.</p>
+              </div>
+
+              <div class="planner-field">
+                <label class="planner-label">1. Select Format</label>
+                <div class="choice-chips" id="grazing-type-chips">
+                  <button type="button" class="choice-chip is-selected" data-value="On-Site Styled Grazing Table">On-Site Grazing Table</button>
+                  <button type="button" class="choice-chip" data-value="Ready-to-Host Cheese &amp; Dip Platter Stack">Ready-to-Host Platter Stack</button>
+                  <button type="button" class="choice-chip" data-value="Festive / Corporate Gifting Hampers">Luxe Gifting Hampers</button>
+                  <button type="button" class="choice-chip" data-value="Dessert &amp; Belgian Fondue Table">Dessert &amp; Fondue Bar</button>
+                </div>
+              </div>
+
+              <div class="planner-row">
+                <div class="planner-field">
+                  <label for="grazing-guests" class="planner-label">2. Guest Count / Box Qty</label>
+                  <select id="grazing-guests" name="guests">
+                    <option value="12–20 Guests (Intimate Gathering)">12–20 Guests (Intimate Gathering)</option>
+                    <option value="25–45 Guests (House Soirée)" selected>25–45 Guests (House Soirée)</option>
+                    <option value="50–80 Guests (Celebration Spread)">50–80 Guests (Celebration Spread)</option>
+                    <option value="100+ Guests (Grand Showcase)">100+ Guests (Grand Showcase)</option>
+                    <option value="15–50 Gift Hampers">15–50 Gift Hampers</option>
+                    <option value="50+ Corporate / Wedding Hampers">50+ Corporate / Wedding Hampers</option>
+                  </select>
+                </div>
+
+                <div class="planner-field">
+                  <label for="grazing-palate" class="planner-label">3. Menu Balance</label>
+                  <select id="grazing-palate" name="palate">
+                    <option value="Balanced Savoury Grazing + Couverture Sweet">Savoury Grazing + Couverture Sweet</option>
+                    <option value="100% Vegetarian &amp; Eggless Curation">100% Vegetarian &amp; Eggless</option>
+                    <option value="Pure Cheese, Dips, Focaccia &amp; Sliders">Pure Cheese, Dips &amp; Savoury</option>
+                    <option value="Jain-Friendly Options Required">Include Jain-Friendly Platter Zone</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="planner-row">
+                <div class="planner-field">
+                  <label for="grazing-date" class="planner-label">4. Event / Delivery Date</label>
+                  <input type="date" id="grazing-date" name="date">
+                </div>
+
+                <div class="planner-field">
+                  <label for="grazing-area" class="planner-label">5. Mumbai Locality</label>
+                  <input type="text" id="grazing-area" name="area" placeholder="e.g. Bandra West, Worli, Juhu, Colaba">
+                </div>
+              </div>
+
+              <div class="planner-row">
+                <div class="planner-field">
+                  <label for="grazing-name" class="planner-label">Your Name</label>
+                  <input type="text" id="grazing-name" name="hostName" placeholder="Host or company name">
+                </div>
+                <div class="planner-field">
+                  <label for="grazing-occasion" class="planner-label">Occasion / Theme Note</label>
+                  <input type="text" id="grazing-occasion" name="occasion" placeholder="e.g. Milestone birthday, Diwali soirée">
+                </div>
+              </div>
+
+              <button type="submit" class="btn-whatsapp-full">
+                Send Grazing Brief on WhatsApp
+              </button>
+              <p class="planner-footnote">Opens WhatsApp with your complete event specifications ready for Chef Aashna's team to quote &amp; customise.</p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         THE KITCHEN DISPATCH SCHEDULE — Tabular Atelier Ledger
+         ========================================================= -->
+    <section class="section section--ledger diorama-reveal" id="kitchen-ledger" aria-labelledby="ledger-heading">
+      <div class="container">
+        <div class="section-header-asymmetric">
+          <span class="folio-label">FOLIO III // CLOUD KITCHEN LOGISTICS &amp; LEAD TIMES</span>
+          <h2 class="section-title" id="ledger-heading">Atelier Baking &amp; Dispatch Schedule</h2>
+          <p class="section-lede">
+            Because every sponge, cheese truffle, focaccia dough, and ganache batch is prepared fresh to order without commercial preservatives, our Mumbai kitchen operates on the notice windows below.
+          </p>
+        </div>
+
+        <div class="ledger-table-wrap">
+          <table class="diorama-ledger" aria-label="Little MissChef preparation lead times and Mumbai delivery schedule">
+            <thead>
+              <tr>
+                <th scope="col">BATCH CODE</th>
+                <th scope="col">PREPARATION CATEGORY &amp; PACKAGING</th>
+                <th scope="col">KITCHEN NOTICE</th>
+                <th scope="col">MUMBAI DISPATCH</th>
+                <th scope="col">BOOKING WINDOW</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="ledger-code">LMC-01</td>
+                <td class="ledger-desc">
+                  <strong>Belgian Couverture Gateaux &amp; Vintage Cakes</strong>
+                  <span>Hand-piped Lambeth &amp; Chantilly cakes packed in tall rigid patisserie boxes with care cards.</span>
+                </td>
+                <td class="ledger-meta">24–48 Hours</td>
+                <td class="ledger-meta">Chilled Cab Courier / Atelier Pickup</td>
+                <td><span class="ledger-status ledger-status--open">OPEN DAILY</span></td>
+              </tr>
+              <tr>
+                <td class="ledger-code">LMC-02</td>
+                <td class="ledger-desc">
+                  <strong>Birchwood Cheese Platters &amp; Gold-Jarred Dips</strong>
+                  <span>Sealed glass jars dressed in petal-blush bands alongside fresh crackers, fruits, and cold-chain boards.</span>
+                </td>
+                <td class="ledger-meta">24 Hours</td>
+                <td class="ledger-meta">All Mumbai Suburbs &amp; South Mumbai</td>
+                <td><span class="ledger-status ledger-status--open">OPEN DAILY</span></td>
+              </tr>
+              <tr>
+                <td class="ledger-code">LMC-03</td>
+                <td class="ledger-desc">
+                  <strong>Cookies, Cupcakes, Brownies &amp; Scallion Focaccia</strong>
+                  <span>Small-batch afternoon bakes using 54.5% Callebaut chocolate buttons and cold-pressed olive oil.</span>
+                </td>
+                <td class="ledger-meta">Same-Day / 24 Hours</td>
+                <td class="ledger-meta">Direct Bike or Cab Delivery</td>
+                <td><span class="ledger-status ledger-status--express">LIMITED DAILY BATCH</span></td>
+              </tr>
+              <tr>
+                <td class="ledger-code">LMC-04</td>
+                <td class="ledger-desc">
+                  <strong>On-Site Styled Event Grazing Tables &amp; Gifting Runs</strong>
+                  <span>Full prop styling with antique brass risers, taper candles, florals, and bespoke menu signage.</span>
+                </td>
+                <td class="ledger-meta">5–14 Days Prior</td>
+                <td class="ledger-meta">On-Site Styling Across Mumbai</td>
+                <td><span class="ledger-status ledger-status--bespoke">BY CONSULTATION</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         INSIDE THE MUMBAI ATELIER — Chef Aashna Tulsiani & "Ring the Bell"
+         ========================================================= -->
+    <section class="section section--atelier diorama-reveal" id="atelier-story" aria-labelledby="atelier-heading">
+      <div class="container">
+        <div class="atelier-grid">
+
+          <!-- Left Visual Composition: Chef Portrait + Heritage "Ring the Bell" Plaque -->
+          <div class="atelier-portraits">
+            <figure class="atelier-frame atelier-frame--chef">
+              <img src="assets/chef-aashna-atelier.jpg"
+                   alt="Chef Aashna Tulsiani in the Little MissChef Mumbai kitchen holding a tray of freshly proofed dough"
+                   loading="lazy">
+              <figcaption class="atelier-caption">
+                <span class="atelier-caption__role">FOUNDER &amp; PASTRY CHEF</span>
+                <span class="atelier-caption__name">Aashna Tulsiani</span>
+              </figcaption>
+            </figure>
+
+            <figure class="atelier-frame atelier-frame--plaque">
+              <img src="assets/ring-the-bell-plaque.jpg"
+                   alt="Little MissChef oxblood kitchen door plaque reading Ring the Bell for a Sweet Treat on the House"
+                   loading="lazy">
+              <figcaption class="atelier-caption">
+                <span class="atelier-caption__role">ATELIER DOORWAY</span>
+                <span class="atelier-caption__name">Mumbai Kitchen</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- Right Editorial Monograph -->
+          <div class="atelier-monograph">
+            <span class="folio-label">FOLIO IV // THE CHEF &amp; HERITAGE</span>
+            <h2 class="section-title" id="atelier-heading">
+              European Pastry Discipline, Mumbai Hosting Warmth.
+            </h2>
+
+            <p class="monograph-body">
+              Founded in Mumbai by <strong>Chef Aashna Tulsiani</strong>—trained at the <em>School for European Pastry (SEP)</em> and showcased at the <em>Jio World Convention Centre Gourmet Exhibition</em>—Little MissChef grew from an obsession with honest couverture chocolate, generous table hosting, and nostalgic patisserie piping.
+            </p>
+
+            <p class="monograph-body">
+              Outside the kitchen hangs our signature mulberry plaque inviting guests to <em>“Ring the bell for a sweet treat on the house.”</em> That same spirit shapes every box leaving the cloud kitchen: 2.5 kg sacks of authentic Belgian Callebaut chocolate, fresh seasonal strawberries and mangoes, slow-fermented garden scallion focaccia, and gold-lidded dip jars tied by hand.
+            </p>
+
+            <blockquote class="atelier-quote">
+              <p>“The little things stay with you—whether it’s the crackle of real couverture ganache or a grazing board everyone gathers around past midnight.”</p>
+              <cite>— Wall inscription at the Little MissChef Kitchen, Mumbai</cite>
+            </blockquote>
+
+            <div class="atelier-cta-row">
+              <a href="https://www.instagram.com/__littlemisschef__" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                Visit @__littlemisschef__ on Instagram
+              </a>
+              <button type="button" class="btn-primary" id="story-whatsapp-btn">
+                <span class="btn-motif btn-motif--bell" aria-hidden="true"></span>
+                Message the Kitchen on WhatsApp
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER — Oxblood Patisserie Colophon
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-wordmark">
+            <span class="brand-script brand-script--light">Little</span>
+            <span class="brand-serif brand-serif--light">MissChef</span>
+          </div>
+          <p class="footer-tagline">“The little things stay with you.”</p>
+          <p class="footer-desc">
+            Boutique cloud patisserie, artisanal cheeseboards, handcrafted dips, luxury gifting hampers, and bespoke event grazing tables by Chef Aashna Tulsiani.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">KITCHEN FOLIOS</h3>
+          <ul class="footer-list">
+            <li><a href="#catalogue" data-jump-cat="desserts">Belgian Couverture Desserts</a></li>
+            <li><a href="#catalogue" data-jump-cat="cheese-grazing">Artisanal Cheese Platters</a></li>
+            <li><a href="#catalogue" data-jump-cat="dips-savoury">Gold-Jarred Gourmet Dips</a></li>
+            <li><a href="#catalogue" data-jump-cat="gifting">Festive &amp; Corporate Hampers</a></li>
+            <li><a href="#grazing-atelier">Event Grazing Tables</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">MUMBAI DISPATCH</h3>
+          <dl class="footer-dl">
+            <dt>Atelier Location</dt>
+            <dd>Mumbai, Maharashtra (Delivery across South Mumbai, Bandra, Juhu, Powai &amp; Suburbs)</dd>
+            <dt>Pre-Order Desk</dt>
+            <dd>10:30 AM – 8:30 PM IST via WhatsApp &amp; Instagram DM</dd>
+            <dt>Instagram</dt>
+            <dd><a href="https://www.instagram.com/__littlemisschef__" target="_blank" rel="noopener noreferrer">@__littlemisschef__</a></dd>
+          </dl>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Little MissChef by Aashna Tulsiani. Crafted in Mumbai.</span>
+        <span>Cloud Kitchen Catalogue &amp; Direct WhatsApp Concierge</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FLOATING TASTING TRAY BAR (Appears when items are in tray)
+       ========================================================= -->
+  <div class="floating-tray-bar" id="floating-tray-bar" hidden>
+    <div class="floating-tray-bar__info">
+      <span class="floating-tray-bar__count" id="bar-tray-count">0 items</span>
+      <span class="floating-tray-bar__total" id="bar-tray-total">₹0</span>
+    </div>
+    <button type="button" class="floating-tray-bar__btn" id="bar-open-tray-btn">
+      Review &amp; Enquire on WhatsApp
+    </button>
+  </div>
+
+  <!-- =========================================================
+       WHATSAPP TASTING TRAY DRAWER (Slide-Over Enquiry Cart)
+       ========================================================= -->
+  <div class="drawer-backdrop" id="tray-backdrop" hidden></div>
+  <aside class="tray-drawer" id="tray-drawer" role="dialog" aria-modal="true" aria-labelledby="tray-drawer-title" hidden>
+    <div class="tray-drawer__header">
+      <div>
+        <span class="folio-label">WHATSAPP ORDER CONCIERGE</span>
+        <h2 class="tray-drawer__title" id="tray-drawer-title">Your Tasting Tray</h2>
+      </div>
+      <button type="button" class="icon-close-btn" id="close-tray-btn" aria-label="Close Tasting Tray">&times;</button>
+    </div>
+
+    <div class="tray-drawer__body">
+      <!-- Empty Tray State -->
+      <div class="tray-empty" id="tray-empty">
+        <span class="tray-empty__motif" aria-hidden="true"></span>
+        <p class="tray-empty__title">Your Tasting Tray is currently empty.</p>
+        <p class="tray-empty__copy">Browse the catalogue to shortlist cakes, cheeseboards, or dip jars—or send a general enquiry straight to our kitchen desk below.</p>
+        <a href="#catalogue" class="btn-secondary" id="tray-browse-btn">Browse Preparations</a>
+      </div>
+
+      <!-- Populated Tray Items -->
+      <div class="tray-items-wrap" id="tray-items-wrap" hidden>
+        <ul class="tray-list" id="tray-list" aria-label="Selected catalogue items"></ul>
+
+        <div class="tray-summary">
+          <div class="tray-summary__row">
+            <span>Estimated Menu Value</span>
+            <strong id="tray-subtotal">₹0</strong>
+          </div>
+          <p class="tray-summary__note">Final total &amp; chilled Mumbai courier charges are confirmed directly on WhatsApp based on your pin code and customisations.</p>
+        </div>
+      </div>
+
+      <!-- Customer Delivery & Occasion Details -->
+      <form class="tray-form" id="tray-enquiry-form" novalidate>
+        <h3 class="tray-form__heading">Dispatch &amp; Customisation Details</h3>
+
+        <div class="tray-form__row">
+          <div class="tray-field">
+            <label for="cust-name">Your Name *</label>
+            <input type="text" id="cust-name" required placeholder="e.g. Meera Kapoor">
+          </div>
+          <div class="tray-field">
+            <label for="cust-mode">Fulfilment</label>
+            <select id="cust-mode">
+              <option value="Mumbai Delivery">Mumbai Delivery</option>
+              <option value="Atelier Self-Pickup">Atelier Self-Pickup</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="tray-form__row">
+          <div class="tray-field">
+            <label for="cust-area">Mumbai Neighbourhood</label>
+            <input type="text" id="cust-area" placeholder="e.g. Bandra West / Worli / Juhu">
+          </div>
+          <div class="tray-field">
+            <label for="cust-date">Preferred Date</label>
+            <input type="date" id="cust-date">
+          </div>
+        </div>
+
+        <div class="tray-field">
+          <label for="cust-notes">Dietary Preferences, Cake Inscription or Gift Card Note</label>
+          <textarea id="cust-notes" rows="2" placeholder="e.g. Make 100% eggless, write 'Happy Anniversary' on cake plaque, evening 6 PM slot..."></textarea>
+        </div>
+
+        <!-- Live Formatted WhatsApp Message Preview -->
+        <div class="wa-preview-box">
+          <div class="wa-preview-box__head">
+            <span>LIVE WHATSAPP DISPATCH PREVIEW</span>
+            <button type="button" class="copy-note-btn" id="copy-enquiry-btn">Copy Text</button>
+          </div>
+          <pre class="wa-preview-box__text" id="wa-message-preview"></pre>
+        </div>
+
+        <button type="submit" class="btn-whatsapp-full" id="send-tray-whatsapp-btn">
+          Send Enquiry to Little MissChef WhatsApp
+        </button>
+      </form>
+    </div>
+  </aside>
+
+  <!-- =========================================================
+       DISH DOSSIER QUICK-VIEW MODAL
+       ========================================================= -->
+  <div class="modal-backdrop" id="dish-modal-backdrop" hidden></div>
+  <div class="dish-modal" id="dish-modal" role="dialog" aria-modal="true" aria-labelledby="modal-dish-title" hidden>
+    <button type="button" class="icon-close-btn dish-modal__close" id="close-modal-btn" aria-label="Close dish details">&times;</button>
+    <div class="dish-modal__grid" id="dish-modal-content"></div>
+  </div>
+
+  <!-- Toast feedback notification -->
+  <div class="atelier-toast" id="atelier-toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
